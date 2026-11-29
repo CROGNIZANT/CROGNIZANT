@@ -94,15 +94,6 @@ I enjoy turning ideas into practical products — from small web experiments to 
 
 ---
 
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=crognizant&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub trophies"/>
-
-</div>
-
----
 
 ## Currently
 
