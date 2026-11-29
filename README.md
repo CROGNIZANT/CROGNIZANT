@@ -60,16 +60,6 @@ I enjoy turning ideas into practical products — from small web experiments to 
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=crognizant&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
-
-</div>
-
----
-
 ## Tech Stack
 
 <div align="center">
