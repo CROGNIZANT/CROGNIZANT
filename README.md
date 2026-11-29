@@ -24,7 +24,7 @@ I enjoy turning ideas into practical products — from small web experiments to 
 - 🌱 Learning **Web Development, CRM & modern development tools**
 - 💹 Interested in **Trading & Investment**
 - ⚡ Day trader
-- 🌐 Portfolio: **[krishportfolio.ai.studio](https://krishportfolio.ai.studio)**
+- 🌐 Portfolio: **[krishdev.ai.studio](https://krishdev.ai.studio)**
 
 ---
 
