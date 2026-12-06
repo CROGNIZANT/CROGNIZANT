@@ -30,13 +30,13 @@ I enjoy turning ideas into practical products — from small web experiments to 
 
 ## Featured Project
 
-### Spendtrackrr
+### Vs code for android
 
-> A personal expense-tracking project focused on making everyday money management simple, clear, and useful.
+> A best and handy platformwhich was only accessable on pc's is right in your hand in your phone [code anytime learn everytime].
 
 **Focus:** `Product` · `Web` · `Finance`
 
-[View Project →](https://Spendtrackrr.ai.studio) · [View Repository →](https://github.com/crognizant/Spendtrackrr.ai.studio)
+[View Project →](https://krishdev.ai.studio) · [View Repository →](https://github.com/crognizant/vscode-phone)
 
 ---
 
@@ -80,7 +80,7 @@ I enjoy turning ideas into practical products — from small web experiments to 
 ## Currently
 
 ```text
-BUILDING     →  Spendtrackrr
+BUILDING     →  A way to make life easy
 LEARNING     →  Web Development · CRM · New Technologies
 EXPLORING    →  Product Ideas · Finance · Trading
 IMPROVING    →  Code · Design · Systems · Execution
