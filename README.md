@@ -20,7 +20,7 @@ I'm **Krish Singh**, the person behind **Crognizant**.
 
 I enjoy turning ideas into practical products — from small web experiments to finance-focused tools. I'm currently focused on improving my development skills, building products, and learning continuously.
 
-- 🔭 Building **[INSISTOR-spend tracking app](https://github.com/CROGNIZANT/INSISTOR)**
+- 🔭 Building **[Vs code for android](https://github.com/CROGNIZANT/vscode-phone)**
 - 🌱 Learning **Web Development, CRM & modern development tools**
 - 💹 Interested in **Trading & Investment**
 - ⚡ Day trader
