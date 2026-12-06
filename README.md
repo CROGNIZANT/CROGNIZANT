@@ -42,14 +42,6 @@ I enjoy turning ideas into practical products — from small web experiments to 
 
 ## GitHub Overview
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=crognizant&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crognizant&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Top languages"/>
-
-</div>
-
 <br>
 
 <div align="center">
